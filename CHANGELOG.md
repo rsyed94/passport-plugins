@@ -2,6 +2,10 @@
 
 The plugin version always equals the `passport-bridge` version it installs.
 
+## 0.55.0
+
+- Installs `passport-bridge@0.55.0`. The guard names every Supabase CLI 3.4.0 command and flag and reads the SQL your agents run, so `psql` and `supabase db` statements show what they change. Railway’s full CLI is named too, and commands Passport can’t name yet say why. (0.54.0 was never published.)
+
 ## 0.53.0
 
 - Installs `passport-bridge@0.53.0`. The guard now sees platform CLIs run through package runners, like `npx wrangler`, `bunx supabase`, `pnpm exec terraform` or `yarn dlx`, and decides them like the CLI typed directly, so Activity names them and your rules apply.
