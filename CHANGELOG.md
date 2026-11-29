@@ -2,6 +2,10 @@
 
 The plugin version always equals the `passport-bridge` version it installs.
 
+## 0.57.0
+
+- Installs `passport-bridge@0.57.0`. Every command of Railway, Supabase, Cloudflare (Wrangler and API v4), Terraform, kubectl, helm, npm, git, `gh` and `sentry-cli` is named, so Activity shows what your agents did on each platform and your rules apply. The guard reads CLI lines hidden in scripts, containers, `xargs` and interpreter code. Commands it can’t name now say why: New command, or Couldn’t read with what it couldn’t read. (The plugin skips 0.56.0; 0.57.0 includes all of it.)
+
 ## 0.55.0
 
 - Installs `passport-bridge@0.55.0`. The guard names every Supabase CLI 3.4.0 command and flag and reads the SQL your agents run, so `psql` and `supabase db` statements show what they change. Railway’s full CLI is named too, and commands Passport can’t name yet say why. (0.54.0 was never published.)
