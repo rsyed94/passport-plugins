@@ -2,6 +2,10 @@
 
 The plugin version always equals the `passport-bridge` version it installs.
 
+## 0.58.0
+
+- Installs `passport-bridge@0.58.0`. When an agent runs a repository script, like `npm run release:local` or `make deploy`, the guard decides the platform commands inside it as if they were typed. A release is one Activity row with what it did on each platform under it, and a Block on Deploy or Open a shell stops the script before it starts.
+
 ## 0.57.0
 
 - Installs `passport-bridge@0.57.0`. Every command of Railway, Supabase, Cloudflare (Wrangler and API v4), Terraform, kubectl, helm, npm, git, `gh` and `sentry-cli` is named, so Activity shows what your agents did on each platform and your rules apply. The guard reads CLI lines hidden in scripts, containers, `xargs` and interpreter code. Commands it can’t name now say why: New command, or Couldn’t read with what it couldn’t read. (The plugin skips 0.56.0; 0.57.0 includes all of it.)
