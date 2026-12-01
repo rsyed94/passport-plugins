@@ -2,6 +2,10 @@
 
 The plugin version always equals the `passport-bridge` version it installs.
 
+## 0.60.0
+
+- Installs `passport-bridge@0.60.0`. The guard records the branch a workflow runs on, the commit a status is set on and the branch a push goes to, so Activity groups them with the work they belong to. A shell variable like `$b` is never taken as a branch name, and a push to a branch Passport can’t name is blocked by any Block on that repository’s branch patterns instead of passing.
+
 ## 0.59.0
 
 - Installs `passport-bridge@0.59.0`. The guard decides repository scripts wherever they appear in a command line, not only when typed alone, so a release run through a chain still shows as one decision. It also runs Codex commands in their working folder and after a leading `cd`, and records the pull request number for `gh pr` edits, comments, closes and creates.
