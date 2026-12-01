@@ -2,6 +2,10 @@
 
 The plugin version always equals the `passport-bridge` version it installs.
 
+## 0.59.0
+
+- Installs `passport-bridge@0.59.0`. The guard decides repository scripts wherever they appear in a command line, not only when typed alone, so a release run through a chain still shows as one decision. It also runs Codex commands in their working folder and after a leading `cd`, and records the pull request number for `gh pr` edits, comments, closes and creates.
+
 ## 0.58.0
 
 - Installs `passport-bridge@0.58.0`. When an agent runs a repository script, like `npm run release:local` or `make deploy`, the guard decides the platform commands inside it as if they were typed. A release is one Activity row with what it did on each platform under it, and a Block on Deploy or Open a shell stops the script before it starts.
