@@ -2,6 +2,10 @@
 
 The plugin version always equals the `passport-bridge` version it installs.
 
+## 0.61.0
+
+- Installs `passport-bridge@0.61.0`. A company can lock the guard on macOS and Linux so only an admin can remove it, and choose whether commands are blocked or run when Passport can’t be reached. Claude Code in GitHub Actions is guarded as the person who started the run. The guard decides more Railway and Supabase actions, masks more secret values, and a blocked member can ask an admin for an exception from the block page. Copilot CLI, Windsurf, Gemini CLI and Antigravity join in preview.
+
 ## 0.60.0
 
 - Installs `passport-bridge@0.60.0`. The guard records the branch a workflow runs on, the commit a status is set on and the branch a push goes to, so Activity groups them with the work they belong to. A shell variable like `$b` is never taken as a branch name, and a push to a branch Passport can’t name is blocked by any Block on that repository’s branch patterns instead of passing.
