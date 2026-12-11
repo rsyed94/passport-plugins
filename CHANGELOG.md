@@ -2,6 +2,10 @@
 
 The plugin version always equals the `passport-bridge` version it installs.
 
+## 0.63.0
+
+- Installs `passport-bridge@0.63.0`. The guard sends the repository and commit with each decision, so Activity ties an agent’s work to the pull request and deploy it shipped in, and it records a pull request’s title when an agent runs `gh pr create` or `gh pr edit --title`. Supabase projects are named as `supabase/config.toml` names them, as a suggestion that never lowers protection. A plain `--read-only` Supabase query counts as a read, and the guard knows Supabase CLI 3.6.0 (`supabase issues`, `supabase skill display`), Wrangler 4.173 and Railway 5.81. (The plugin skips 0.62.0; 0.63.0 includes all of it.)
+
 ## 0.61.0
 
 - Installs `passport-bridge@0.61.0`. A company can lock the guard on macOS and Linux so only an admin can remove it, and choose whether commands are blocked or run when Passport can’t be reached. Claude Code in GitHub Actions is guarded as the person who started the run. The guard decides more Railway and Supabase actions, masks more secret values, and a blocked member can ask an admin for an exception from the block page. Copilot CLI, Windsurf, Gemini CLI and Antigravity join in preview.
