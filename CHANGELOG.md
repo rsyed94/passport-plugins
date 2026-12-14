@@ -2,6 +2,10 @@
 
 The plugin version always equals the `passport-bridge` version it installs.
 
+## 0.64.0
+
+- Installs `passport-bridge@0.64.0`. A busy computer no longer turns a slow guard into a refusal: the guard answers first, and decides within 30 seconds, before Claude Code or Cursor would refuse the command, including on a locked computer and in Codex. The guard names and classifies every IAM, S3, RDS and Secrets Manager write of the `aws` CLI, so a rule can decide each one.
+
 ## 0.63.0
 
 - Installs `passport-bridge@0.63.0`. The guard sends the repository and commit with each decision, so Activity ties an agent’s work to the pull request and deploy it shipped in, and it records a pull request’s title when an agent runs `gh pr create` or `gh pr edit --title`. Supabase projects are named as `supabase/config.toml` names them, as a suggestion that never lowers protection. A plain `--read-only` Supabase query counts as a read, and the guard knows Supabase CLI 3.6.0 (`supabase issues`, `supabase skill display`), Wrangler 4.173 and Railway 5.81. (The plugin skips 0.62.0; 0.63.0 includes all of it.)
