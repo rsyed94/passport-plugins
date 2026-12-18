@@ -2,6 +2,10 @@
 
 The plugin version always equals the `passport-bridge` version it installs.
 
+## 0.65.0
+
+- Installs `passport-bridge@0.65.0`. The guard reads commands an agent wraps in another shell (`bash -c`, `eval`, a script piped into a shell, `trap`, prompt variables) and decides them like the plain command; a script it can't read is decided as Couldn't read on every connected app, once per line. Sourcing a profile with Homebrew's, nvm's (published releases) or nvm's auto-use lines asks nothing. A hook daemon answers repeat checks in about 30 ms.
+
 ## 0.64.0
 
 - Installs `passport-bridge@0.64.0`. A busy computer no longer turns a slow guard into a refusal: the guard answers first, and decides within 30 seconds, before Claude Code or Cursor would refuse the command, including on a locked computer and in Codex. The guard names and classifies every IAM, S3, RDS and Secrets Manager write of the `aws` CLI, so a rule can decide each one.
