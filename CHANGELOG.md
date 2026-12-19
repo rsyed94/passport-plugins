@@ -2,6 +2,10 @@
 
 The plugin version always equals the `passport-bridge` version it installs.
 
+## 0.65.1
+
+- Installs `passport-bridge@0.65.1`. A script that runs the command it is given (a wrapper ending in `exec "$@"`, or a function that runs its arguments) has that command decided like the same command typed directly. A program name the guard can't read behind a launcher (`exec`, `command`, `env`, `nohup`, `timeout`, `xargs`) is decided as Couldn't read. An internal error in one of the guard's readers marks that app's part of the line Couldn't read instead of skipping it. Each CLI version runs its own hook daemon.
+
 ## 0.65.0
 
 - Installs `passport-bridge@0.65.0`. The guard reads commands an agent wraps in another shell (`bash -c`, `eval`, a script piped into a shell, `trap`, prompt variables) and decides them like the plain command; a script it can't read is decided as Couldn't read on every connected app, once per line. Sourcing a profile with Homebrew's, nvm's (published releases) or nvm's auto-use lines asks nothing. A hook daemon answers repeat checks in about 30 ms.
