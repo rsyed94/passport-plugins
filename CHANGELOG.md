@@ -2,6 +2,10 @@
 
 The plugin version always equals the `passport-bridge` version it installs.
 
+## 0.67.0
+
+- Installs `passport-bridge@0.67.0`. A command of any size is decided in time; one too long to read doesn't run when it may delete files, run a vendor's CLI or run a script. Hooks stay on the warm daemon after an update, and `passport hook status` no longer waits for input. A script whose file can't be told is counted unless something it could be names a connected app. An ordinary push is no longer read as a push to every branch, and a command handed to a Railway shell is no longer read as registering a key.
+
 ## 0.66.0
 
 - Installs `passport-bridge@0.66.0`. A script the guard can't read is listed only for the connected apps its command names, or counted when it names none, instead of once for every app. A push records the commit it sent. A message written as a quoted heredoc is read as text, not as commands. A report Passport couldn't save during an outage is sent again.
