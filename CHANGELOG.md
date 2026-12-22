@@ -2,6 +2,10 @@
 
 The plugin version always equals the `passport-bridge` version it installs.
 
+## 0.66.0
+
+- Installs `passport-bridge@0.66.0`. A script the guard can't read is listed only for the connected apps its command names, or counted when it names none, instead of once for every app. A push records the commit it sent. A message written as a quoted heredoc is read as text, not as commands. A report Passport couldn't save during an outage is sent again.
+
 ## 0.65.1
 
 - Installs `passport-bridge@0.65.1`. A script that runs the command it is given (a wrapper ending in `exec "$@"`, or a function that runs its arguments) has that command decided like the same command typed directly. A program name the guard can't read behind a launcher (`exec`, `command`, `env`, `nohup`, `timeout`, `xargs`) is decided as Couldn't read. An internal error in one of the guard's readers marks that app's part of the line Couldn't read instead of skipping it. Each CLI version runs its own hook daemon.
