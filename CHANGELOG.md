@@ -2,6 +2,10 @@
 
 The plugin version always equals the `passport-bridge` version it installs.
 
+## 0.68.0
+
+- Installs `passport-bridge@0.68.0`. SQL an agent runs on a Railway database is read, and so is a command in an `if`, `while` or `until`. Reading Railway secrets is seen in a folder with no Railway link. Sessions show their name and state in Passport, and a computer lists its agents' MCP servers on its own where the company's plan includes it. A `gh` or `railway` command that failed says so. A harmless command is no longer refused as "not signed in" just after Passport's servers are updated.
+
 ## 0.67.0
 
 - Installs `passport-bridge@0.67.0`. A command of any size is decided in time; one too long to read doesn't run when it may delete files, run a vendor's CLI or run a script. Hooks stay on the warm daemon after an update, and `passport hook status` no longer waits for input. A script whose file can't be told is counted unless something it could be names a connected app. An ordinary push is no longer read as a push to every branch, and a command handed to a Railway shell is no longer read as registering a key.
