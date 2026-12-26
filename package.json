@@ -1,6 +1,6 @@
 {
   "name": "passport-plugins",
-  "version": "0.68.3",
+  "version": "0.68.4",
   "private": true,
   "description": "Development tooling for the Passport agent plugin. Not published.",
   "license": "MIT",

@@ -2,6 +2,10 @@
 
 The plugin version always equals the `passport-bridge` version it installs.
 
+## 0.68.4
+
+- Installs `passport-bridge@0.68.4`. A `gh` or `git` command that a script or a line of code starts is checked like one typed in the shell. On a computer a company locked, everyday commands run while nobody is signed in; what can't be undone and what changes an app still doesn't. A command that reaches the guard late is waited for longer.
+
 ## 0.68.3
 
 - Installs `passport-bridge@0.68.3`. A guard that isn't working never stops an agent: the command runs, and the company's admins are told which computer it is. In Codex, file edits and the ChatGPT app's JavaScript tool are checked too, through a second hook you trust once in Codex.
