@@ -2,6 +2,10 @@
 
 The plugin version always equals the `passport-bridge` version it installs.
 
+## 0.68.3
+
+- Installs `passport-bridge@0.68.3`. A guard that isn't working never stops an agent: the command runs, and the company's admins are told which computer it is. In Codex, file edits and the ChatGPT app's JavaScript tool are checked too, through a second hook you trust once in Codex.
+
 ## 0.68.0
 
 - Installs `passport-bridge@0.68.0`. SQL an agent runs on a Railway database is read, and so is a command in an `if`, `while` or `until`. Reading Railway secrets is seen in a folder with no Railway link. Sessions show their name and state in Passport, and a computer lists its agents' MCP servers on its own where the company's plan includes it. A `gh` or `railway` command that failed says so. A harmless command is no longer refused as "not signed in" just after Passport's servers are updated.
