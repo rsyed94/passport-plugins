@@ -2,6 +2,10 @@
 
 The plugin version always equals the `passport-bridge` version it installs.
 
+## 0.68.6
+
+- Installs `passport-bridge@0.68.6`. Where a company connected Neon, a command that drops, resets or deletes on one of its databases is checked before it runs: with `psql`, a migration tool, Neon's own command line or its API. A database on the computer itself is left alone. More of the ways code starts `gh` and `git` are checked. On a computer a company locked, the hook passes less on to the guard; an admin installs the lock again to get that.
+
 ## 0.68.4
 
 - Installs `passport-bridge@0.68.4`. A `gh` or `git` command that a script or a line of code starts is checked like one typed in the shell. On a computer a company locked, everyday commands run while nobody is signed in; what can't be undone and what changes an app still doesn't. A command that reaches the guard late is waited for longer.
