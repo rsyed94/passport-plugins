@@ -2,6 +2,10 @@
 
 The plugin version always equals the `passport-bridge` version it installs.
 
+## 0.68.8
+
+- Installs `passport-bridge@0.68.8`. A shell script that Python or Node code on the same line writes and then runs is checked as it will run, and every change in one GitHub GraphQL request is checked, not only the first. A GitHub query that only reads is asked about less often. `passport init` names the apps a company hasn't connected and plans no sign-in for them.
+
 ## 0.68.7
 
 - Installs `passport-bridge@0.68.7`. Several commands an agent sends at once are read as the shell reads them, also with comments and longer texts between them. More forms of `gh api` changes are checked, and several scripts on one line are told apart in more cases. On a computer a company locked, an admin installs the lock again to get all of it.
