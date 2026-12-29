@@ -2,6 +2,10 @@
 
 The plugin version always equals the `passport-bridge` version it installs.
 
+## 0.68.9
+
+- Installs `passport-bridge@0.68.9`. An app a company connects while the guard is running is checked from the first change there. When the guard's program is missing or crashes on a Mac, a command no longer waits long for it. On a computer two people share, what one person's agents did is never recorded as the other's. Giving a database role or adding a login is named for what it is. On a computer a company locked, an admin installs the lock again to get all of it.
+
 ## 0.68.8
 
 - Installs `passport-bridge@0.68.8`. A shell script that Python or Node code on the same line writes and then runs is checked as it will run, and every change in one GitHub GraphQL request is checked, not only the first. A GitHub query that only reads is asked about less often. `passport init` names the apps a company hasn't connected and plans no sign-in for them.
