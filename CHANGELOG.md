@@ -2,6 +2,10 @@
 
 The plugin version always equals the `passport-bridge` version it installs.
 
+## 0.68.11
+
+- Installs `passport-bridge@0.68.11`. A command run through another tool, such as `railway run`, `doppler run` or `op run`, is checked too. A file changed through GitHub's API is asked about together with the push that lands it. What the guard refused while Passport couldn't be reached is told later, once. On a computer a company locked, an admin installs the lock again to get all of it.
+
 ## 0.68.9
 
 - Installs `passport-bridge@0.68.9`. An app a company connects while the guard is running is checked from the first change there. When the guard's program is missing or crashes on a Mac, a command no longer waits long for it. On a computer two people share, what one person's agents did is never recorded as the other's. Giving a database role or adding a login is named for what it is. On a computer a company locked, an admin installs the lock again to get all of it.
